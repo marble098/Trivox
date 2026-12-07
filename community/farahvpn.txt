@@ -1,6 +1,6 @@
 # Trivox community mirror
 # channel=@farahvpn
-# generated_at=2026-12-06T21:23:55+00:00
+# generated_at=2026-12-07T02:43:09+00:00
 # source_route=telegram
 # count=160
 vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@104.16.148.244:443?sni=freeceshi6.frii.site&alpn=http/1.1&type=ws&host=freeceshi6.frii.site&path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NETfp=chrome&security=tls#
